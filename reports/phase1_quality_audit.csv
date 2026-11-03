@@ -1,0 +1,11 @@
+issue,count,pct,decision
+missing rating / user_id / parent_asin,0,0.0,exclude from EDA copy
+rating outside 1-5,0,0.0,exclude from EDA copy
+timestamp before 1995 or after 2023-12-31,0,0.0,report
+negative helpful_vote,0,0.0,report
+exact duplicate (user_id + parent_asin + text),1061,1.13,exclude from EDA copy (same rule in Phase 2 pipeline)
+"same text, any user/product (mostly short generic texts)",4841,5.14,keep (not a true duplicate)
+empty text after cleaning,129,0.14,"keep, flag (has_text)"
+very short text (1-2 words),4415,4.69,"keep, report"
+contains [[VIDEOID:...]] token,1005,1.07,flag; removed only in derived column text_clean
+product price missing,46028,48.89,keep + has_price flag

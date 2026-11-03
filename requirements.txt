@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn
+pyarrow
+jupyter
+langdetect
+scikit-learn
+vaderSentiment

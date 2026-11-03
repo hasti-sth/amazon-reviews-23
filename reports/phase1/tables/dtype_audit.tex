@@ -1,0 +1,17 @@
+\begin{tabular}{@{}lllp{2.4cm}p{3.7cm}rp{2.6cm}@{}}
+\toprule
+{File} & {Field} & {Observed dtype} & {Expected} & {Meaning / unit} & {Inconsistent} & {Decision} \\
+\midrule
+{reviews} & {rating} & {float64} & {number 1-5, whole stars} & {stars (ordinal)} & {0} & {none found; used as is} \\
+{reviews} & {timestamp} & {int64} & {integer} & {ms since 1970 (converted to review\_date)} & {0} & {none found; used as is} \\
+{reviews} & {helpful\_vote} & {int64} & {non-negative integer} & {votes} & {0} & {none found; used as is} \\
+{reviews} & {verified\_purchase} & {bool} & {boolean} & {flag} & {0} & {none found; used as is} \\
+{reviews} & {user\_id} & {str} & {non-empty string} & {anonymous ID} & {0} & {none found; used as is} \\
+{reviews} & {parent\_asin} & {str} & {non-empty string} & {product group ID} & {0} & {none found; used as is} \\
+{reviews} & {text} & {str} & {string} & {free text (English)} & {0} & {none found; used as is} \\
+{reviews} & {images} & {object} & {list} & {user images (count used)} & {0} & {none found; used as is} \\
+{items} & {price} & {object} & {positive number} & {currency not documented (assumed USD)} & {0} & {none found; used as is} \\
+{items} & {average\_rating} & {float64} & {number 1-5} & {stars (page average)} & {0} & {none found; used as is} \\
+{items} & {rating\_number} & {int64} & {positive integer} & {number of ratings on the page} & {0} & {none found; used as is} \\
+\bottomrule
+\end{tabular}

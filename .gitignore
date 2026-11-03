@@ -1,0 +1,27 @@
+# Dataset files (do not commit raw or processed data)
+data/*
+!data/data_README.md
+
+*.parquet
+*.jsonl
+*.jsonl.gz
+
+# Python
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+
+# OS files
+.DS_Store
+Thumbs.db

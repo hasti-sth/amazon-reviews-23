@@ -1,0 +1,19 @@
+\begin{tabular}{@{}p{4.3cm}rrp{4.2cm}p{3.3cm}@{}}
+\toprule
+{Pattern} & {Reviews} & {Share (\%)} & {Example} & {Decision} \\
+\midrule
+{Control characters} & {1} & {0.00} & {Didn't fit my MIM strat?. These don't seem to} & {keep; strip in Phase 2} \\
+{Replacement character U+FFFD} & {0} & {0.00} & {-} & {keep; report} \\
+{Mojibake sequences} & {0} & {0.00} & {-} & {keep; report} \\
+{HTML entities} & {2,205} & {2.34} & {I had a really hard time choosing how many st} & {keep; decode in Phase 2} \\
+{HTML tags} & {15,384} & {16.34} & {The guitar was virtually flawless out of the } & {keep; strip in Phase 2} \\
+{URLs} & {94} & {0.10} & {The stand is not, as some said, unusable. It'} & {keep} \\
+{[[VIDEOID]] placeholders} & {1,005} & {1.07} & {[[VIDEOID:11... This digital keyboard is amaz} & {removed in derived column only} \\
+{10+ identical characters in a row} & {164} & {0.17} & {THE GOOD:<br />--------------<br />* Nice ide} & {keep} \\
+{Same word 5+ times in a row} & {4} & {0.00} & {So so so so so so pleased with this rad thing} & {keep} \\
+{Emoji / pictographs} & {968} & {1.03} & {This keyboard/piano is amazing for the price.} & {keep} \\
+{Non-Latin letters (Cyrillic, Arabic, CJK...)} & {6} & {0.01} & {Great guitar reminiscent of a Gibson ES175 Cl} & {keep} \\
+{No letters at all (digits/punctuation only)} & {93} & {0.10} & {?} & {keep} \\
+{ALL CAPS (20+ letters)} & {251} & {0.27} & {YUP ORDERED 3 OF THESE...2 FOR LPJ'S AND ONE } & {keep} \\
+\bottomrule
+\end{tabular}
