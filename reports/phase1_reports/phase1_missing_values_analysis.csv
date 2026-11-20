@@ -1,0 +1,60 @@
+column,missing_pct,non_missing_count,decision
+Sub Brand,99.99,1,exclude from EDA copy (>50% missing)
+Batteries Required?,99.99,1,exclude from EDA copy (>50% missing)
+Batteries Included?,99.99,1,exclude from EDA copy (>50% missing)
+Part Number,99.98,2,exclude from EDA copy (>50% missing)
+Warranty Description,99.96,3,exclude from EDA copy (>50% missing)
+Keyboard Description,99.9,8,exclude from EDA copy (>50% missing)
+Manufacturer,99.82,15,exclude from EDA copy (>50% missing)
+Supported Software,99.81,16,exclude from EDA copy (>50% missing)
+Wattage,99.71,24,exclude from EDA copy (>50% missing)
+Finish Type,99.7,25,exclude from EDA copy (>50% missing)
+Included Components,99.69,26,exclude from EDA copy (>50% missing)
+Voltage,99.53,39,exclude from EDA copy (>50% missing)
+Guitar Attribute,99.5,42,exclude from EDA copy (>50% missing)
+Output Wattage,99.27,61,exclude from EDA copy (>50% missing)
+Material,99.24,64,exclude from EDA copy (>50% missing)
+Instrument Key,98.88,94,exclude from EDA copy (>50% missing)
+Battery type,98.15,155,exclude from EDA copy (>50% missing)
+Connectivity Technology,97.53,207,exclude from EDA copy (>50% missing)
+Model Name,96.81,267,exclude from EDA copy (>50% missing)
+Item Dimensions LxWxH,96.68,278,exclude from EDA copy (>50% missing)
+Country of Origin,96.28,312,exclude from EDA copy (>50% missing)
+Style,95.68,362,exclude from EDA copy (>50% missing)
+Age Range (Description),93.88,513,exclude from EDA copy (>50% missing)
+String Gauge,92.56,624,exclude from EDA copy (>50% missing)
+Skill Level,90.31,812,exclude from EDA copy (>50% missing)
+Proficiency Level,88.85,935,exclude from EDA copy (>50% missing)
+Power Source,87.08,1083,exclude from EDA copy (>50% missing)
+Size,87.07,1084,exclude from EDA copy (>50% missing)
+Special Feature,84.61,1290,exclude from EDA copy (>50% missing)
+Package Dimensions,82.87,1436,exclude from EDA copy (>50% missing)
+Number of Keys,81.68,1536,exclude from EDA copy (>50% missing)
+price,80.58,1628,keep
+String Material Type,80.35,1647,exclude from EDA copy (>50% missing)
+Number of Keyboard Keys,80.22,1658,exclude from EDA copy (>50% missing)
+String Material,78.64,1790,exclude from EDA copy (>50% missing)
+Scale Length,57.77,3540,exclude from EDA copy (>50% missing)
+Is Discontinued By Manufacturer,55.86,3700,exclude from EDA copy (>50% missing)
+Hand Orientation,41.59,4896,keep
+Guitar Bridge System,41.02,4944,keep
+Back Material,40.72,4969,keep
+Top Material,40.17,5015,keep
+Guitar Pickup Configuration,39.05,5109,keep
+Fretboard Material,38.5,5155,keep
+Neck Material Type,35.59,5399,keep
+Color,34.97,5451,keep
+Product Dimensions,32.76,5636,keep
+Body Material,32.63,5647,keep
+Number of Strings,31.47,5744,keep
+Color Name,27.89,6044,keep
+Brand,17.19,6941,keep
+Item Weight,14.44,7172,keep
+Date First Available,3.65,8076,keep
+store,0.88,8308,keep
+instrument_type,0.0,8382,keep
+rating_number,0.0,8382,keep
+main_category,0.0,8382,keep
+average_rating,0.0,8382,keep
+parent_asin,0.0,8382,keep
+title,0.0,8382,keep

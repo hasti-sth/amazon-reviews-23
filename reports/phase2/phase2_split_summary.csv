@@ -1,0 +1,4 @@
+split,products,reviews,reviews_share_pct,mean_rating,five_star_pct,one_star_pct,electric_guitar_pct,largest_product_share_pct
+train,5965,66490,71.4,4.208,64.1,8.9,46.9,2.06
+val,1202,13298,14.3,4.208,64.1,8.9,52.0,13.11
+test,1215,13297,14.3,4.208,64.1,8.9,45.0,22.94

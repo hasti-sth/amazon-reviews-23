@@ -1,0 +1,10 @@
+cluster,name,top_terms,size,share_pct,mean_rating,one_two_star_pct,five_star_pct,electric_guitar_pct,median_price,median_words,has_image_pct,neg_cue_rate,pos_cue_rate,five_star_with_neg_cue_pct
+0,cluster 0,"loves, old, year old, year, gift, daughter, son, daughter loves, son loves, christmas, bought, grandson",5714,8.6,4.74,3.0,84.5,32.9,125.0,21.0,3.9,0.11,5.32,1.2
+1,cluster 1,"not, work, did not, working, broken, power, did, not work, return, no, star, missing",7529,11.3,2.24,62.5,12.3,33.8,130.0,33.0,6.8,2.26,0.67,16.3
+2,cluster 2,"guitar, great guitar, amp, guitar great, nice guitar, beautiful, electric guitar, guitar price, electric, love guitar, good guitar, great",10325,15.5,4.46,7.4,70.7,99.3,189.0,37.0,8.7,0.23,5.42,3.7
+3,cluster 3,"piano, keys, real, real piano, sound, weighted, digital, like, feel, digital piano, great piano, like real",8422,12.7,4.28,11.0,64.2,0.2,499.0,62.0,8.0,0.21,3.26,4.9
+4,cluster 4,"great, good, product, love, value, beginners, great product, quality, easy, great value, good quality, perfect",12871,19.4,4.73,2.3,81.7,38.2,150.0,13.0,5.8,0.12,10.27,0.8
+5,cluster 5,"neck, guitar, pickups, guitars, bridge, body, finish, frets, fret, strings, pickup, tone",9268,13.9,4.12,13.0,55.2,99.1,210.0,132.0,15.5,0.22,1.56,11.0
+6,cluster 6,"keyboard, great keyboard, stand, keyboard great, keys, love keyboard, good keyboard, nice keyboard, music, features, beginner keyboard, headphones",6663,10.0,4.25,11.2,62.3,0.0,180.0,41.0,5.5,0.28,4.49,3.6
+7,cluster 7,"excelente, muy, para, es, la, el, que, mi, bueno, calidad, lo, buen",686,1.0,4.52,8.7,79.9,31.2,130.0,8.0,11.4,0.01,0.08,0.0
+8,cluster 8,"stars, stars great, stars good, stars love, stars nice, stars excellent, stars awesome, stars perfect, love, stars works, excellent, great",5012,7.5,4.65,2.9,76.4,42.8,150.0,5.0,0.8,0.09,7.98,0.1

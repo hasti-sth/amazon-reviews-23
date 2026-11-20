@@ -1,0 +1,6 @@
+step,remaining
+raw subset,94146
+exclude missing rating / user / product,94146
+exclude rating outside 1-5,94146
+exclude exact duplicates,93085
+products with at least one review,8382

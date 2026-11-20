@@ -1,0 +1,22 @@
+{
+  "reviews": 93085,
+  "products": 8382,
+  "train_reviews": 66490,
+  "val_reviews": 13298,
+  "test_reviews": 13297,
+  "train_products": 5965,
+  "val_products": 1202,
+  "test_products": 1215,
+  "numeric_features": 15,
+  "binary_features": 3,
+  "tfidf_vocabulary": 50000,
+  "svd_components": 100,
+  "svd_explained_variance_pct": 14.2,
+  "documents_clustered_train": 66490,
+  "chosen_k": 9,
+  "silhouette_at_k": 0.0439,
+  "seed_ari_mean": 0.679,
+  "subsample_ari_mean": 0.695,
+  "scaling_ari": 0.056,
+  "empty_text_share_train_pct": 0.0
+}

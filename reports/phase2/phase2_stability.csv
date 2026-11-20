@@ -1,0 +1,6 @@
+test,ARI,verdict
+5 different seeds (mean pairwise ARI),0.679,stable
+5 different seeds (minimum pairwise ARI),0.523,moderate
+"70% subsample, assign all points (mean ARI)",0.695,stable
+"70% subsample, assign all points (min ARI)",0.571,moderate
+different global scaling of SVD components,0.056,unstable
