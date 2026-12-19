@@ -1,0 +1,10 @@
+,value
+products_shared_between_splits,0.0
+val_reviews_by_users_seen_in_train_pct,9.92
+test_reviews_by_users_seen_in_train_pct,11.48
+val_exact_text_also_in_train_pct (>=6 words),0.12
+test_exact_text_also_in_train_pct (>=6 words),0.12
+val_near_duplicate_cos>=0.9_pct,0.32
+val_near_duplicate_cos>=0.8_pct,0.48
+test_near_duplicate_cos>=0.9_pct,0.31
+test_near_duplicate_cos>=0.8_pct,0.57

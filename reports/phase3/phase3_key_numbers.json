@@ -1,0 +1,256 @@
+{
+  "train_reviews": 66490,
+  "val_reviews": 13298,
+  "test_reviews": 13297,
+  "cv_folds": 5,
+  "bootstrap_resamples": 500,
+  "selected": {
+    "reg": {
+      "structured": "structured_hgb",
+      "text": "text_linear",
+      "fusion": "fusion_late"
+    },
+    "clf": {
+      "structured": "structured_linear",
+      "text": "text_linear",
+      "fusion": "fusion_early"
+    }
+  },
+  "test_reg": {
+    "B0 median": {
+      "MAE": 0.7915,
+      "RMSE": 1.5112,
+      "R2": -0.3781
+    },
+    "B1 mean": {
+      "MAE": 1.015,
+      "RMSE": 1.2873,
+      "R2": -0.0
+    },
+    "B3 VADER": {
+      "MAE": 0.7172,
+      "RMSE": 0.9835,
+      "R2": 0.4162
+    },
+    "structured_linear": {
+      "MAE": 0.8061,
+      "RMSE": 1.0626,
+      "R2": 0.3187
+    },
+    "structured_hgb": {
+      "MAE": 0.5292,
+      "RMSE": 0.9979,
+      "R2": 0.3991
+    },
+    "text_linear": {
+      "MAE": 0.4735,
+      "RMSE": 0.7025,
+      "R2": 0.7022
+    },
+    "fusion_early": {
+      "MAE": 0.4725,
+      "RMSE": 0.7015,
+      "R2": 0.7031
+    },
+    "fusion_late": {
+      "MAE": 0.3511,
+      "RMSE": 0.6991,
+      "R2": 0.7051
+    }
+  },
+  "test_clf": {
+    "B2 majority": {
+      "macro_F1": 0.2946,
+      "ROC_AUC_macro_ovr": 0.5,
+      "PR_AUC_negative": 0.1357,
+      "accuracy": 0.7919
+    },
+    "B3 VADER": {
+      "macro_F1": 0.5432,
+      "ROC_AUC_macro_ovr": 0.7763,
+      "PR_AUC_negative": 0.6035,
+      "accuracy": 0.7637
+    },
+    "structured_linear": {
+      "macro_F1": 0.5219,
+      "ROC_AUC_macro_ovr": 0.8265,
+      "PR_AUC_negative": 0.625,
+      "accuracy": 0.816
+    },
+    "structured_hgb": {
+      "macro_F1": 0.5528,
+      "ROC_AUC_macro_ovr": 0.8555,
+      "PR_AUC_negative": 0.6636,
+      "accuracy": 0.7066
+    },
+    "text_linear": {
+      "macro_F1": 0.6825,
+      "ROC_AUC_macro_ovr": 0.9273,
+      "PR_AUC_negative": 0.8428,
+      "accuracy": 0.8851
+    },
+    "fusion_early": {
+      "macro_F1": 0.6467,
+      "ROC_AUC_macro_ovr": 0.9145,
+      "PR_AUC_negative": 0.7962,
+      "accuracy": 0.8775
+    },
+    "fusion_late": {
+      "macro_F1": 0.6785,
+      "ROC_AUC_macro_ovr": 0.9296,
+      "PR_AUC_negative": 0.8448,
+      "accuracy": 0.826
+    }
+  },
+  "safety": {
+    "products_shared_between_splits": 0,
+    "val_reviews_by_users_seen_in_train_pct": 9.92,
+    "test_reviews_by_users_seen_in_train_pct": 11.48,
+    "val_exact_text_also_in_train_pct (>=6 words)": 0.12,
+    "test_exact_text_also_in_train_pct (>=6 words)": 0.12,
+    "val_near_duplicate_cos>=0.9_pct": 0.32,
+    "val_near_duplicate_cos>=0.8_pct": 0.48,
+    "test_near_duplicate_cos>=0.9_pct": 0.31,
+    "test_near_duplicate_cos>=0.8_pct": 0.57
+  },
+  "control_reg": [
+    {
+      "model": "text_linear",
+      "MAE": 0.4735,
+      "MAE_ci_low": 0.4627,
+      "MAE_ci_high": 0.4882,
+      "RMSE": 0.7025,
+      "RMSE_ci_low": 0.6866,
+      "RMSE_ci_high": 0.7181
+    },
+    {
+      "model": "text_calibrated",
+      "MAE": 0.3585,
+      "MAE_ci_low": 0.3444,
+      "MAE_ci_high": 0.3784,
+      "RMSE": 0.7197,
+      "RMSE_ci_low": 0.7011,
+      "RMSE_ci_high": 0.7476
+    },
+    {
+      "model": "fusion_late",
+      "MAE": 0.3511,
+      "MAE_ci_low": 0.338,
+      "MAE_ci_high": 0.3678,
+      "RMSE": 0.6991,
+      "RMSE_ci_low": 0.6806,
+      "RMSE_ci_high": 0.7214
+    },
+    {
+      "model": "structured_hgb",
+      "MAE": 0.5292,
+      "MAE_ci_low": 0.4963,
+      "MAE_ci_high": 0.5557,
+      "RMSE": 0.9979,
+      "RMSE_ci_low": 0.9322,
+      "RMSE_ci_high": 1.0453
+    }
+  ],
+  "control_reg_pairs": [
+    {
+      "A": "fusion_late",
+      "B": "text_calibrated",
+      "meaning": "added value of structured features (equal loss and learner)",
+      "metric": "MAE",
+      "A_minus_B": -0.0076,
+      "ci_low": -0.0128,
+      "ci_high": -0.0037,
+      "share_A_better": 0.998,
+      "CI_excludes_0": true
+    },
+    {
+      "A": "fusion_late",
+      "B": "text_calibrated",
+      "meaning": "added value of structured features (equal loss and learner)",
+      "metric": "RMSE",
+      "A_minus_B": -0.0213,
+      "ci_low": -0.0294,
+      "ci_high": -0.0151,
+      "share_A_better": 1.0,
+      "CI_excludes_0": true
+    },
+    {
+      "A": "text_calibrated",
+      "B": "text_linear",
+      "meaning": "gain from calibration / loss only (no structured features)",
+      "metric": "MAE",
+      "A_minus_B": -0.1146,
+      "ci_low": -0.1252,
+      "ci_high": -0.1041,
+      "share_A_better": 1.0,
+      "CI_excludes_0": true
+    },
+    {
+      "A": "text_calibrated",
+      "B": "text_linear",
+      "meaning": "gain from calibration / loss only (no structured features)",
+      "metric": "RMSE",
+      "A_minus_B": 0.0187,
+      "ci_low": 0.0062,
+      "ci_high": 0.034,
+      "share_A_better": 0.002,
+      "CI_excludes_0": true
+    },
+    {
+      "A": "fusion_late",
+      "B": "text_linear",
+      "meaning": "total gain of late fusion (as in section 7)",
+      "metric": "MAE",
+      "A_minus_B": -0.1222,
+      "ci_low": -0.1311,
+      "ci_high": -0.1135,
+      "share_A_better": 1.0,
+      "CI_excludes_0": true
+    },
+    {
+      "A": "fusion_late",
+      "B": "text_linear",
+      "meaning": "total gain of late fusion (as in section 7)",
+      "metric": "RMSE",
+      "A_minus_B": -0.0025,
+      "ci_low": -0.0124,
+      "ci_high": 0.0087,
+      "share_A_better": 0.73,
+      "CI_excludes_0": false
+    }
+  ],
+  "control_clf": [
+    {
+      "model": "text_linear",
+      "macro_F1": 0.6825,
+      "ROC_AUC_macro_ovr": 0.9273,
+      "PR_AUC_negative": 0.8428,
+      "macro_F1_ci_low": 0.6532,
+      "macro_F1_ci_high": 0.6973
+    },
+    {
+      "model": "text_calibrated",
+      "macro_F1": 0.6702,
+      "ROC_AUC_macro_ovr": 0.9249,
+      "PR_AUC_negative": 0.8505,
+      "macro_F1_ci_low": 0.6351,
+      "macro_F1_ci_high": 0.6925
+    },
+    {
+      "model": "fusion_late",
+      "macro_F1": 0.6785,
+      "ROC_AUC_macro_ovr": 0.9296,
+      "PR_AUC_negative": 0.8448,
+      "macro_F1_ci_low": 0.6436,
+      "macro_F1_ci_high": 0.7008
+    },
+    {
+      "model": "fusion_early",
+      "macro_F1": 0.6467,
+      "ROC_AUC_macro_ovr": 0.9145,
+      "PR_AUC_negative": 0.7962,
+      "macro_F1_ci_low": 0.6156,
+      "macro_F1_ci_high": 0.6636
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+A,B,meaning,metric,A_minus_B,ci_low,ci_high,share_A_better,CI_excludes_0
+fusion_late,text_calibrated,added value of structured features (equal loss and learner),MAE,-0.0076011045201121565,-0.012833292610444325,-0.003720358418008759,0.998,True
+fusion_late,text_calibrated,added value of structured features (equal loss and learner),RMSE,-0.021264977599317596,-0.02939353517201267,-0.015070622787504123,1.0,True
+text_calibrated,text_linear,gain from calibration / loss only (no structured features),MAE,-0.11458410441867951,-0.12519126792489585,-0.10412722035191273,1.0,True
+text_calibrated,text_linear,gain from calibration / loss only (no structured features),RMSE,0.018737883467115645,0.006220323839765427,0.03397075556944321,0.002,True
+fusion_late,text_linear,total gain of late fusion (as in section 7),MAE,-0.12218520893879167,-0.1311390794420662,-0.1135101067679485,1.0,True
+fusion_late,text_linear,total gain of late fusion (as in section 7),RMSE,-0.0025270941322019544,-0.012435379201227144,0.008720853356323546,0.73,False

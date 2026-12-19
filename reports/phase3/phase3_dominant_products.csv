@@ -1,0 +1,4 @@
+split,largest_product_reviews,largest_product_share_pct,top3_share_pct
+train,1367,2.06,5.96
+val,1744,13.11,21.09
+test,3050,22.94,27.82

@@ -1,0 +1,10 @@
+feature(s),known when the review is posted?,comment
+review text + headline (text_model),yes,written by the reviewer at posting time
+"length, style, aspect and cue-word features",yes,computed from the text only
+"verified, has_image",yes,recorded when the review is posted
+instrument_type,yes,"product metadata, constant over time"
+review_age_years,yes (with care),monotone function of the review date; reference date is the crawl date 2023-09-08
+"log_price, has_price",partly,"crawl-time snapshot (2023), not the price on the review date -> kept with has_price flag, interpret carefully"
+helpful_vote,no,accumulates after posting -> excluded (future information)
+"average_rating, rating_number",no,product-page snapshot that includes the target review -> excluded
+mentions_star_count / '5 stars' in text,"yes, but leaks the label",kept in the text; effect measured by masking in section 9
